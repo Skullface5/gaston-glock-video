@@ -17,7 +17,7 @@ export const GastonGlockVideo: React.FC = () => {
           </Sequence>
         );
       })}
-      <Audio src={staticFile("gaston-glock/mix.mp3")} />
+      <Audio src={staticFile("gaston-glock/mix.wav")} />
     </AbsoluteFill>
   );
 };
