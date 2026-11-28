@@ -1,0 +1,473 @@
+{
+ "fps": 30,
+ "duration": 113.4,
+ "ev": {
+  "c1_t_1": {
+   "kind": "type",
+   "t": 0.35,
+   "text": "THE CURTAIN-ROD MAN",
+   "cps": 24,
+   "ding": false
+  },
+  "c1_d_1_l": {
+   "kind": "type",
+   "t": 1.1,
+   "text": "VIENNA",
+   "cps": 26,
+   "ding": false
+  },
+  "c1_d_1_r": {
+   "kind": "roll",
+   "t": 1.35,
+   "t2": 2.05,
+   "from": 1900,
+   "to": 1929
+  },
+  "c1_d_2_l": {
+   "kind": "type",
+   "t": 3.5,
+   "text": "AUSTRIA",
+   "cps": 26,
+   "ding": false
+  },
+  "c1_d_2_r": {
+   "kind": "roll",
+   "t": 3.75,
+   "t2": 4.45,
+   "from": 1900,
+   "to": 1980
+  },
+  "c1_p_1_0": {
+   "kind": "type",
+   "t": 7.8500000000000005,
+   "text": "THE WALTHER P38",
+   "cps": 24,
+   "ding": false
+  },
+  "c1_p_1_1": {
+   "kind": "type",
+   "t": 8.65,
+   "text": "SECOND WORLD WAR",
+   "cps": 24,
+   "ding": false
+  },
+  "c1_t_2": {
+   "kind": "type",
+   "t": 13.2,
+   "text": "DEUTSCH-WAGRAM, AUSTRIA",
+   "cps": 24,
+   "ding": false
+  },
+  "c1_p_2_0": {
+   "kind": "type",
+   "t": 16.55,
+   "text": "GASTON GLOCK",
+   "cps": 24,
+   "ding": false
+  },
+  "c1_p_2_1": {
+   "kind": "type",
+   "t": 17.65,
+   "text": "ENGINEER \u00b7 DEUTSCH-WAGRAM",
+   "cps": 24,
+   "ding": false
+  },
+  "c1_t_3": {
+   "kind": "type",
+   "t": 18.25,
+   "text": "CURTAIN RODS",
+   "cps": 24,
+   "ding": false
+  },
+  "c1_t_4": {
+   "kind": "type",
+   "t": 19.9,
+   "text": "ARMY KNIVES",
+   "cps": 24,
+   "ding": false
+  },
+  "c1_t_5": {
+   "kind": "type",
+   "t": 22.05,
+   "text": "PLASTICS AND CONTRACTS",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_p_1_0": {
+   "kind": "type",
+   "t": 25.95,
+   "text": "EUROPE'S BEST GUN MEN",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_t_1": {
+   "kind": "type",
+   "t": 28.25,
+   "text": "EX-HECKLER & KOCH",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_t_2": {
+   "kind": "type",
+   "t": 33.3,
+   "text": "THREE MONTHS",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_d_1_l": {
+   "kind": "type",
+   "t": 36.45,
+   "text": "PARTS",
+   "cps": 26,
+   "ding": false
+  },
+  "c2_d_1_r": {
+   "kind": "roll",
+   "t": 36.7,
+   "t2": 37.400000000000006,
+   "from": 0,
+   "to": 34
+  },
+  "c2_d_2_l": {
+   "kind": "type",
+   "t": 40.75,
+   "text": "ROUNDS",
+   "cps": 26,
+   "ding": false
+  },
+  "c2_d_2_r": {
+   "kind": "roll",
+   "t": 41.0,
+   "t2": 41.7,
+   "from": 0,
+   "to": 17
+  },
+  "c2_t_3": {
+   "kind": "type",
+   "t": 39.6,
+   "text": "NYLON FRAME",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_t_4": {
+   "kind": "type",
+   "t": 43.1,
+   "text": "THREE SAFETIES INSIDE",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_t_5": {
+   "kind": "type",
+   "t": 44.6,
+   "text": "NO SWITCH OUTSIDE",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_d_3_l": {
+   "kind": "type",
+   "t": 46.6,
+   "text": "19 MAY",
+   "cps": 26,
+   "ding": false
+  },
+  "c2_d_3_r": {
+   "kind": "roll",
+   "t": 46.85,
+   "t2": 47.550000000000004,
+   "from": 1900,
+   "to": 1982
+  },
+  "c2_p_2_0": {
+   "kind": "type",
+   "t": 49.75,
+   "text": "THE AUSTRIAN ARMY",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_t_6": {
+   "kind": "type",
+   "t": 52.8,
+   "text": "FROZEN IN ICE",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_t_7": {
+   "kind": "type",
+   "t": 54.45,
+   "text": "BURIED IN MUD",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_t_8": {
+   "kind": "type",
+   "t": 56.05,
+   "text": "DROPPED \u00b7 RUN OVER",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_p_3_0": {
+   "kind": "type",
+   "t": 62.550000000000004,
+   "text": "PISTOLE 80",
+   "cps": 24,
+   "ding": false
+  },
+  "c2_t_9": {
+   "kind": "type",
+   "t": 65.45,
+   "text": "THE GLOCK 17",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_t_1": {
+   "kind": "type",
+   "t": 69.8,
+   "text": "SMYRNA, GEORGIA",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_t_2": {
+   "kind": "type",
+   "t": 71.3,
+   "text": "COLBY, KANSAS \u00b7 12 OFFICERS",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_p_1_0": {
+   "kind": "type",
+   "t": 76.60000000000001,
+   "text": "AMERICAN POLICE",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_p_1_1": {
+   "kind": "type",
+   "t": 77.55,
+   "text": "1986",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_p_2_0": {
+   "kind": "type",
+   "t": 80.05000000000001,
+   "text": "LUXEMBOURG \u00b7 JULY 1999",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_t_3": {
+   "kind": "type",
+   "t": 85.35,
+   "text": "HIS OWN ADVISER",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_t_4": {
+   "kind": "type",
+   "t": 88.7,
+   "text": "HIRED A HITMAN",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_t_5": {
+   "kind": "type",
+   "t": 91.5,
+   "text": "A RUBBER MALLET",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_t_6": {
+   "kind": "type",
+   "t": 93.6,
+   "text": "MADE TO LOOK LIKE AN ACCIDENT",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_d_1_l": {
+   "kind": "type",
+   "t": 95.9,
+   "text": "HE WAS",
+   "cps": 26,
+   "ding": false
+  },
+  "c3_d_1_r": {
+   "kind": "roll",
+   "t": 96.15,
+   "t2": 96.85000000000001,
+   "from": 0,
+   "to": 70
+  },
+  "c3_t_7": {
+   "kind": "type",
+   "t": 99.0,
+   "text": "BOTH MEN WENT TO PRISON",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_d_2_l": {
+   "kind": "type",
+   "t": 100.65,
+   "text": "DIED",
+   "cps": 26,
+   "ding": false
+  },
+  "c3_d_2_r": {
+   "kind": "roll",
+   "t": 100.9,
+   "t2": 101.60000000000001,
+   "from": 1900,
+   "to": 2023
+  },
+  "c3_p_3_0": {
+   "kind": "type",
+   "t": 106.75,
+   "text": "1929 \u2014 2023",
+   "cps": 24,
+   "ding": false
+  },
+  "c3_t_8": {
+   "kind": "type",
+   "t": 109.4,
+   "text": "THE CURTAIN-ROD MAN",
+   "cps": 24,
+   "ding": false
+  }
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "name": "projector",
+   "gain": -27,
+   "loop": true
+  },
+  {
+   "t": 3.12,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 7.15,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 7.32,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 12.42,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 15.899999999999999,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 16.07,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 25.2,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 25.566,
+   "name": "boom",
+   "gain": -9
+  },
+  {
+   "t": 36.07,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 40.37,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 46.22,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 49.050000000000004,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 49.22,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 60.2,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 61.900000000000006,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 62.07,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 68.592,
+   "name": "boom",
+   "gain": -9
+  },
+  {
+   "t": 75.9,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 76.07,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 79.35000000000001,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 79.52,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 95.52,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 97.2,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 100.27,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 106.05,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 106.22,
+   "name": "whip",
+   "gain": -18
+  }
+ ]
+}
